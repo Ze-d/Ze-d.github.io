@@ -1,0 +1,20 @@
+# 友链数据
+# 修改内容后 hexo g 即可生效
+# 如需添加头像，修改 avatar 字段为图片 URL
+- class_name: 个人资料
+  class_desc: 收集和记录一些自己喜欢的博客和个人资料
+  link_list:
+    - name: 个人作品集
+      link: https://ze-d.github.io/Portfolio/#/
+      avatar: https://ze-d.github.io/Portfolio/assets/avatar-Mi8lAviN.png
+      descr: 修改为你的朋友的博客信息
+      
+- class_name: 技术博客
+  class_desc: 值得推荐的技术类博客
+  link_list:
+    - name: 阮一峰的网络日志
+      link: https://www.ruanyifeng.com/blog/
+      avatar: https://www.ruanyifeng.com/blog/images/person2.jpg
+      descr: 科技爱好者周刊，关注前端与互联网技术
+
+
