@@ -142,3 +142,93 @@ a:hover {
 *::-webkit-scrollbar-thumb {
   background: #222;
 }
+
+/* ==========================================
+   Homepage — Minimal Text List
+   ========================================== */
+
+/* Remove card box and background from post items */
+.recent-post-item {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 10px 0 !important;
+  margin: 0 !important;
+}
+
+/* Thin line separator between posts */
+.recent-post-item + .recent-post-item {
+  border-top: 1px solid #1a1a1a !important;
+}
+
+/* Hide cover images on homepage */
+.recent-post-item .post_cover {
+  display: none !important;
+}
+
+/* Article title — compact and clean */
+.recent-post-info .article-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #d0d0d0;
+  text-decoration: none;
+}
+
+.recent-post-info .article-title:hover {
+  color: #f0f0f0;
+}
+
+/* Date — small, muted, right-aligned or inline */
+.recent-post-info .article-meta-wrap {
+  font-size: 10px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.recent-post-info .article-meta-wrap a,
+.recent-post-info .article-meta-wrap time,
+.recent-post-info .article-meta-wrap .post-meta-date {
+  color: #555 !important;
+  font-size: 10px;
+}
+
+/* Hide meta icons */
+.recent-post-info .article-meta-wrap i {
+  color: #555;
+  font-size: 9px;
+}
+
+.recent-post-info .article-meta-separator {
+  color: #333;
+}
+
+/* Remove content excerpt */
+.recent-post-info .content {
+  display: none;
+}
+
+/* Pagination — minimal text */
+#pagination .pagination {
+  text-align: left;
+  margin-top: 32px;
+}
+
+#pagination a,
+#pagination span {
+  font-size: 11px;
+  color: #666 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0;
+  text-decoration: none;
+}
+
+#pagination a:hover {
+  color: #c0c0c0 !important;
+}
+
+/* Hide sticky pin icon */
+.recent-post-info .article-title .sticky {
+  display: none;
+}
