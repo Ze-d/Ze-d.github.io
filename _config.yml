@@ -112,6 +112,12 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: butterfly
 
+# Inject custom CSS
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/brutalist.css">
+  bottom:
+
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 ## using https instead of ssh
