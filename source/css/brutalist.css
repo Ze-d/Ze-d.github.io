@@ -78,3 +78,67 @@
   --card-hover-box-shadow: none;
   --toc-link-color: #888;
 }
+
+/* ==========================================
+   Global Typography — All Monospace
+   ========================================== */
+
+body {
+  font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code',
+               'Consolas', 'Courier New', monospace !important;
+  font-size: 13px;
+  line-height: 1.8;
+  background: #0a0a0a;
+  color: #c0c0c0;
+}
+
+/* Code font — same as body */
+code,
+pre,
+figure.highlight,
+kbd,
+samp {
+  font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code',
+               'Consolas', 'Courier New', monospace !important;
+}
+
+/* Links — underline only, no color */
+a {
+  color: #c0c0c0;
+  text-decoration: underline;
+  text-decoration-color: #444;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #e0e0e0;
+  text-decoration-color: #888;
+}
+
+/* Site title */
+#site-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+#site-subtitle {
+  font-size: 11px;
+  color: #666;
+}
+
+/* Global line-height for readability */
+#content-inner,
+#article-container,
+.recent-posts {
+  line-height: 1.8;
+}
+
+/* Scrollbar — minimal */
+*::-webkit-scrollbar {
+  width: 3px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #222;
+}
