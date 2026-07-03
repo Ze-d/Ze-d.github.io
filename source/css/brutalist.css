@@ -1,49 +1,52 @@
 /* ==========================================
-   Brutalist Terminal — CSS Variable Reset
+   Brutalist Terminal — Black + Orange + White
    ========================================== */
 
 :root {
+  /* Accent */
+  --accent: #f97316;
+
   /* Background — deep black */
-  --global-bg: #0a0a0a;
-  --card-bg: #0f0f0f;
-  --sidebar-bg: #0a0a0a;
-  --sidebar-menu-bg: #0f0f0f;
-  --search-bg: #0f0f0f;
-  --preloader-bg: #0a0a0a;
+  --global-bg: #050505;
+  --card-bg: #080808;
+  --sidebar-bg: #050505;
+  --sidebar-menu-bg: #080808;
+  --search-bg: #080808;
+  --preloader-bg: #050505;
 
   /* Text */
   --global-font-size: 13px;
-  --font-color: #c0c0c0;
+  --font-color: #bbb;
 
   /* Borders & separators */
-  --hr-border: #1a1a1a;
-  --hr-before-color: #333;
-  --tab-border-color: #1a1a1a;
-  --light-grey: #1a1a1a;
-  --dark-grey: #333;
+  --hr-border: #111;
+  --hr-before-color: #2a2a2a;
+  --tab-border-color: #111;
+  --light-grey: #111;
+  --dark-grey: #2a2a2a;
   --white: #e0e0e0;
   --text-highlight-color: #e0e0e0;
 
   /* Code */
   --blockquote-color: #999;
-  --blockquote-bg: #0f0f0f;
+  --blockquote-bg: #080808;
 
-  /* Misc — neutralize all Butterfly accent colors */
+  /* Misc */
   --btn-color: #999;
-  --btn-bg: #0f0f0f;
+  --btn-bg: #080808;
   --btn-hover-color: #e0e0e0;
-  --text-bg-hover: rgba(255, 255, 255, 0.05);
-  --pseudo-hover: #333;
+  --text-bg-hover: rgba(255, 255, 255, 0.03);
+  --pseudo-hover: #2a2a2a;
   --headline-presudo: #555;
-  --scrollbar-color: #222;
-  --default-bg-color: #333;
-  --zoom-bg: #0a0a0a;
-  --mark-bg: rgba(255, 255, 255, 0.15);
-  --tab-button-bg: #0f0f0f;
+  --scrollbar-color: #1a1a1a;
+  --default-bg-color: #2a2a2a;
+  --zoom-bg: #050505;
+  --mark-bg: rgba(255, 255, 255, 0.1);
+  --tab-button-bg: #080808;
   --tab-button-color: #888;
-  --tab-button-hover-bg: #1a1a1a;
-  --tab-button-active-bg: #1a1a1a;
-  --reward-pop: #0f0f0f;
+  --tab-button-hover-bg: #111;
+  --tab-button-active-bg: #111;
+  --reward-pop: #080808;
   --toc-link-color: #888;
 
   /* Card shadows — remove */
@@ -51,29 +54,29 @@
   --card-hover-box-shadow: none;
 }
 
-/* Override dark mode attribute too (if darkmode toggle leaves residue) */
 [data-theme='dark'] {
-  --global-bg: #0a0a0a;
-  --font-color: #c0c0c0;
-  --card-bg: #0f0f0f;
-  --sidebar-bg: #0a0a0a;
-  --search-bg: #0f0f0f;
-  --hr-border: #1a1a1a;
-  --hr-before-color: #333;
-  --tab-border-color: #1a1a1a;
+  --accent: #f97316;
+  --global-bg: #050505;
+  --font-color: #bbb;
+  --card-bg: #080808;
+  --sidebar-bg: #050505;
+  --search-bg: #080808;
+  --hr-border: #111;
+  --hr-before-color: #2a2a2a;
+  --tab-border-color: #111;
   --blockquote-color: #999;
-  --blockquote-bg: #0f0f0f;
+  --blockquote-bg: #080808;
   --btn-color: #999;
-  --btn-bg: #0f0f0f;
+  --btn-bg: #080808;
   --btn-hover-color: #e0e0e0;
-  --text-bg-hover: rgba(255, 255, 255, 0.05);
-  --light-grey: #1a1a1a;
-  --dark-grey: #333;
+  --text-bg-hover: rgba(255, 255, 255, 0.03);
+  --light-grey: #111;
+  --dark-grey: #2a2a2a;
   --white: #e0e0e0;
   --text-highlight-color: #e0e0e0;
-  --scrollbar-color: #222;
-  --zoom-bg: #0a0a0a;
-  --mark-bg: rgba(255, 255, 255, 0.15);
+  --scrollbar-color: #1a1a1a;
+  --zoom-bg: #050505;
+  --mark-bg: rgba(255, 255, 255, 0.1);
   --card-box-shadow: none;
   --card-hover-box-shadow: none;
   --toc-link-color: #888;
@@ -88,11 +91,10 @@ body {
                'Consolas', 'Courier New', monospace !important;
   font-size: 13px;
   line-height: 1.8;
-  background: #0a0a0a;
-  color: #c0c0c0;
+  background: #050505;
+  color: #bbb;
 }
 
-/* Code font — same as body */
 code,
 pre,
 figure.highlight,
@@ -102,17 +104,18 @@ samp {
                'Consolas', 'Courier New', monospace !important;
 }
 
-/* Links — underline only, no color */
+/* Links — underline, orange on hover */
 a {
-  color: #c0c0c0;
+  color: #bbb;
   text-decoration: underline;
-  text-decoration-color: #444;
+  text-decoration-color: #333;
   text-underline-offset: 3px;
+  transition: color 0.15s, text-decoration-color 0.15s;
 }
 
 a:hover {
-  color: #e0e0e0;
-  text-decoration-color: #888;
+  color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 
 /* Site title */
@@ -127,11 +130,15 @@ a:hover {
   color: #666;
 }
 
-/* Global line-height for readability */
+/* Global line-height + solid bg to block background image */
 #content-inner,
 #article-container,
 .recent-posts {
   line-height: 1.8;
+}
+
+#content-inner {
+  background: #050505;
 }
 
 /* Scrollbar — minimal */
@@ -147,9 +154,8 @@ a:hover {
    Homepage — Minimal Text List
    ========================================== */
 
-/* Remove card box and background from post items */
 .recent-post-item {
-  background: transparent !important;
+  background: #080808 !important;
   box-shadow: none !important;
   border: none !important;
   border-radius: 0 !important;
@@ -157,29 +163,28 @@ a:hover {
   margin: 0 !important;
 }
 
-/* Thin line separator between posts */
 .recent-post-item + .recent-post-item {
-  border-top: 1px solid #1a1a1a !important;
+  border-top: 1px solid #111 !important;
 }
 
-/* Hide cover images on homepage */
 .recent-post-item .post_cover {
   display: none !important;
 }
 
-/* Article title — compact and clean */
+/* Article title */
 .recent-post-info .article-title {
   font-size: 14px;
   font-weight: 500;
   color: #d0d0d0;
   text-decoration: none;
+  transition: color 0.15s;
 }
 
 .recent-post-info .article-title:hover {
-  color: #f0f0f0;
+  color: var(--accent);
 }
 
-/* Date — small, muted, right-aligned or inline */
+/* Date */
 .recent-post-info .article-meta-wrap {
   font-size: 10px;
   color: #555;
@@ -193,7 +198,6 @@ a:hover {
   font-size: 10px;
 }
 
-/* Hide meta icons */
 .recent-post-info .article-meta-wrap i {
   color: #555;
   font-size: 9px;
@@ -203,12 +207,15 @@ a:hover {
   color: #333;
 }
 
-/* Remove content excerpt */
+/* Article excerpt */
 .recent-post-info .content {
-  display: none;
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+  line-height: 1.6;
 }
 
-/* Pagination — minimal text */
+/* Pagination */
 #pagination .pagination {
   text-align: left;
   margin-top: 32px;
@@ -225,54 +232,48 @@ a:hover {
 }
 
 #pagination a:hover {
-  color: #c0c0c0 !important;
+  color: var(--accent) !important;
 }
 
-/* Hide sticky pin icon */
 .recent-post-info .article-title .sticky {
   display: none;
 }
 
 /* ==========================================
-   Code Blocks — Minimal Left Border
+   Code Blocks — Left Orange Border
    ========================================== */
 
-/* Remove box shadow and rounded corners */
 figure.highlight {
-  background: #0f0f0f;
+  background: #080808;
   border: none;
   border-radius: 0;
   box-shadow: none;
   margin: 16px 0;
 }
 
-/* Add left border instead of box */
 figure.highlight table,
 figure.highlight > div,
 figure.highlight > pre {
-  border-left: 2px solid #333;
+  border-left: 2px solid var(--accent);
   border-radius: 0;
 }
 
-/* Code block background */
 figure.highlight .code,
 figure.highlight pre {
-  background: #0f0f0f;
+  background: #080808;
   color: #999;
 }
 
-/* Gutter (line numbers) — muted */
 figure.highlight .gutter {
-  background: #0d0d0d;
+  background: #060606;
   color: #444;
-  border-right: 1px solid #1a1a1a;
+  border-right: 1px solid #111;
 }
 
 figure.highlight .gutter pre {
   color: #444;
 }
 
-/* Remove toolbar (copy/language buttons) */
 figure.highlight .highlight-tools,
 figure.highlight .copy-button,
 .highlight-tools {
@@ -281,24 +282,23 @@ figure.highlight .copy-button,
 
 /* Inline code */
 code {
-  background: #111;
+  background: #0a0a0a;
   color: #aaa;
   padding: 1px 6px;
   border-radius: 2px;
   font-size: 12px;
 }
 
-/* Code in headings should inherit heading size */
 h1 code, h2 code, h3 code, h4 code {
   font-size: inherit;
 }
 
 /* Pre blocks */
 pre {
-  background: #0f0f0f;
+  background: #080808;
   padding: 12px 16px;
   border-radius: 0;
-  border-left: 2px solid #333;
+  border-left: 2px solid var(--accent);
   overflow-x: auto;
 }
 
@@ -308,10 +308,9 @@ pre code {
 }
 
 /* ==========================================
-   Article Page — Typography
+   Article Page
    ========================================== */
 
-/* Article title */
 #post-info h1,
 .post-title {
   font-size: 18px;
@@ -320,7 +319,6 @@ pre code {
   line-height: 1.4;
 }
 
-/* Post meta */
 #post-info .article-meta,
 .post-meta {
   font-size: 10px;
@@ -356,47 +354,44 @@ pre code {
 #article-container h2 {
   font-size: 15px;
   padding-bottom: 4px;
-  border-bottom: 1px solid #222;
+  border-bottom: 1px solid var(--accent);
 }
 #article-container h3 { font-size: 14px; }
 #article-container h4 { font-size: 13px; }
 
-/* Paragraphs */
 #article-container p {
   margin: 0.8em 0;
-  color: #c0c0c0;
+  color: #bbb;
 }
 
-/* Blockquote — left border */
+/* Blockquote — orange left border */
 blockquote,
 #article-container blockquote {
-  background: #0f0f0f;
-  border-left: 2px solid #333;
+  background: #080808;
+  border-left: 2px solid var(--accent);
   color: #999;
   padding: 8px 16px;
   margin: 16px 0;
   border-radius: 0;
 }
 
-/* Horizontal rule */
 hr {
   border: none;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid #111;
   margin: 32px 0;
 }
 
-/* Lists */
 #article-container ul,
 #article-container ol {
   padding-left: 1.5em;
-  color: #c0c0c0;
+  color: #bbb;
 }
 
 #article-container li {
   margin: 0.3em 0;
 }
 
-/* Tables — minimal */
+/* Tables */
 #article-container table {
   border-collapse: collapse;
   width: 100%;
@@ -404,12 +399,12 @@ hr {
 }
 
 #article-container th {
-  background: #0f0f0f;
+  background: #080808;
   color: #999;
   font-weight: 600;
   padding: 8px 12px;
   text-align: left;
-  border-bottom: 2px solid #222;
+  border-bottom: 2px solid var(--accent);
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -417,34 +412,35 @@ hr {
 
 #article-container td {
   padding: 8px 12px;
-  border-bottom: 1px solid #1a1a1a;
-  color: #c0c0c0;
+  border-bottom: 1px solid #111;
+  color: #bbb;
 }
 
-/* Images — subtle frame */
 #article-container img {
-  border: 1px solid #1a1a1a;
+  border: 1px solid #111;
   border-radius: 2px;
 }
 
-/* Strong / bold */
 #article-container strong {
   color: #e0e0e0;
   font-weight: 600;
 }
 
-/* Post copyright block */
 .post-copyright {
-  background: #0f0f0f;
-  border: 1px solid #1a1a1a;
+  background: #080808;
+  border: 1px solid #111;
   border-radius: 0;
   color: #888;
   font-size: 11px;
 }
 
+.post-copyright:before {
+  color: var(--accent) !important;
+}
+
 /* Related posts */
 .related-posts {
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid #111;
   padding-top: 16px;
 }
 
@@ -452,24 +448,28 @@ hr {
   color: #999;
 }
 
-/* Tags and categories */
+.related-posts a:hover {
+  color: var(--accent);
+}
+
+/* Tags and categories — orange accent */
 .article-meta__tags,
 .article-meta__categories {
-  color: #555 !important;
+  color: var(--accent) !important;
 }
 
 .article-meta__tags:hover,
 .article-meta__categories:hover {
-  color: #999 !important;
+  color: #fb923c !important;
 }
 
 /* ==========================================
-   Navigation — Minimal Text
+   Navigation
    ========================================== */
 
 #nav {
-  background: #0a0a0a;
-  border-bottom: 1px solid #1a1a1a;
+  background: #050505;
+  border-bottom: 1px solid #111;
   box-shadow: none;
 }
 
@@ -478,36 +478,34 @@ hr {
   color: #888;
   font-size: 12px;
   text-decoration: none;
+  transition: color 0.15s;
 }
 
 #nav a:hover,
 #nav .site-page:hover {
-  color: #e0e0e0;
+  color: var(--accent);
 }
 
-/* Nav menu items */
 #nav #menus a {
   text-decoration: none;
 }
 
-/* Nav icons — smaller and muted */
 #nav i {
   color: #555;
   font-size: 11px;
 }
 
-/* Mobile menu toggle */
 #nav #toggle-menu {
   color: #888;
 }
 
 /* ==========================================
-   Footer — Minimal
+   Footer
    ========================================== */
 
 #footer {
   background: transparent;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid #111;
   padding: 20px 0;
   color: #555;
   font-size: 11px;
@@ -516,17 +514,17 @@ hr {
 #footer a {
   color: #666;
   text-decoration: none;
+  transition: color 0.15s;
 }
 
 #footer a:hover {
-  color: #999;
+  color: var(--accent);
 }
 
 #footer .framework-info {
   color: #444;
 }
 
-/* Remove footer background image overlay */
 #footer:before {
   display: none;
 }
@@ -536,8 +534,8 @@ hr {
    ========================================== */
 
 #aside-content .card-widget {
-  background: #0f0f0f;
-  border: 1px solid #1a1a1a;
+  background: #080808;
+  border: 1px solid #111;
   border-radius: 0;
   box-shadow: none;
 }
@@ -545,7 +543,7 @@ hr {
 #aside-content .card-widget .item-headline {
   font-size: 12px;
   color: #999;
-  border-bottom: 1px solid #1a1a1a;
+  border-bottom: 1px solid #111;
   padding-bottom: 8px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -554,68 +552,74 @@ hr {
 #aside-content .card-widget a {
   color: #888;
   text-decoration: none;
+  transition: color 0.15s;
 }
 
 #aside-content .card-widget a:hover {
-  color: #ccc;
+  color: var(--accent);
 }
 
-/* Sidebar archive/tag/category lists */
 #aside-content .card-archives a,
 #aside-content .card-tags a,
 #aside-content .card-categories a {
   font-size: 11px;
 }
 
-/* Avatar card */
 #aside-content .card-info img {
   border: 1px solid #222;
   border-radius: 2px;
 }
 
 /* ==========================================
+   Table of Contents — Orange accent
+   ========================================== */
+
+.toc-link:hover {
+  color: var(--accent) !important;
+}
+
+.toc-link.active {
+  background: var(--accent) !important;
+  color: #050505 !important;
+}
+
+/* Sidebar stats — orange on hover instead of blue */
+.site-data > a:hover div {
+  color: var(--accent) !important;
+}
+
+/* ==========================================
    Cleanup — Hide Unwanted Elements
    ========================================== */
 
-/* Hide the rightside floating buttons */
 #rightside {
   display: none !important;
 }
 
-/* Hide social share buttons */
 #social-share,
 .social-share,
 .share-article {
   display: none !important;
 }
 
-/* Hide the #web_bg background overlay */
-#web_bg {
-  display: none !important;
-}
-
-/* Hide loading screen */
 #loading-box,
 .loading-box,
 .pace {
   display: none !important;
 }
 
-/* Remove top banner images on all pages */
 #page-header {
-  background-image: none !important;
-  background-color: transparent !important;
+  /* banner preserved */
 }
 
-/* Hide post edit button, reward button */
 .post-edit-link,
 #reward {
   display: none !important;
 }
 
-/* Post nav (prev/next) */
+/* Post nav */
 #post-nav {
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid #111;
   padding-top: 16px;
   margin-top: 32px;
 }
@@ -624,10 +628,11 @@ hr {
   color: #888;
   font-size: 12px;
   text-decoration: none;
+  transition: color 0.15s;
 }
 
 #post-nav a:hover {
-  color: #ccc;
+  color: var(--accent);
 }
 
 /* ==========================================
@@ -637,16 +642,17 @@ hr {
 .tag-cloud a,
 .card-tags .tag-cloud a {
   color: #888;
-  background: #0f0f0f;
-  border: 1px solid #1a1a1a;
+  background: #080808;
+  border: 1px solid #111;
   border-radius: 2px;
   padding: 2px 8px;
   font-size: 11px;
   text-decoration: none;
+  transition: color 0.15s, border-color 0.15s;
 }
 
 .tag-cloud a:hover,
 .card-tags .tag-cloud a:hover {
-  color: #ccc;
-  border-color: #333;
+  color: var(--accent);
+  border-color: var(--accent);
 }

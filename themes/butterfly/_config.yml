@@ -56,7 +56,7 @@ avatar:
   effect: false
 
 # Disable all banner images
-disable_top_img: true
+disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
 default_top_img: /img/bkground.png
@@ -88,7 +88,7 @@ footer_img: false
 
 # Website Background
 # Can set it to color or image url
-background: false
+background: /img/bkground.png
 
 cover:
   # Disable the cover or not
@@ -177,9 +177,9 @@ index_layout: 1
 # 3: auto_excerpt (default)
 # false: do not show the article introduction
 index_post_content:
-  method: false
+  method: 3
   # If you set method to 2 or 3, the length need to config
-  length: 500
+  length: 200
 
 # --------------------------------------
 # Post Settings
@@ -427,9 +427,9 @@ wordcount:
 
 # Busuanzi count for PV / UV in site
 busuanzi:
-  site_uv: true
-  site_pv: true
-  page_pv: true
+  site_uv: false
+  site_pv: false
+  page_pv: false
 
 # --------------------------------------
 # Math
