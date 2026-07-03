@@ -1,0 +1,80 @@
+/* ==========================================
+   Brutalist Terminal — CSS Variable Reset
+   ========================================== */
+
+:root {
+  /* Background — deep black */
+  --global-bg: #0a0a0a;
+  --card-bg: #0f0f0f;
+  --sidebar-bg: #0a0a0a;
+  --sidebar-menu-bg: #0f0f0f;
+  --search-bg: #0f0f0f;
+  --preloader-bg: #0a0a0a;
+
+  /* Text */
+  --global-font-size: 13px;
+  --font-color: #c0c0c0;
+
+  /* Borders & separators */
+  --hr-border: #1a1a1a;
+  --hr-before-color: #333;
+  --tab-border-color: #1a1a1a;
+  --light-grey: #1a1a1a;
+  --dark-grey: #333;
+  --white: #e0e0e0;
+  --text-highlight-color: #e0e0e0;
+
+  /* Code */
+  --blockquote-color: #999;
+  --blockquote-bg: #0f0f0f;
+
+  /* Misc — neutralize all Butterfly accent colors */
+  --btn-color: #999;
+  --btn-bg: #0f0f0f;
+  --btn-hover-color: #e0e0e0;
+  --text-bg-hover: rgba(255, 255, 255, 0.05);
+  --pseudo-hover: #333;
+  --headline-presudo: #555;
+  --scrollbar-color: #222;
+  --default-bg-color: #333;
+  --zoom-bg: #0a0a0a;
+  --mark-bg: rgba(255, 255, 255, 0.15);
+  --tab-button-bg: #0f0f0f;
+  --tab-button-color: #888;
+  --tab-button-hover-bg: #1a1a1a;
+  --tab-button-active-bg: #1a1a1a;
+  --reward-pop: #0f0f0f;
+  --toc-link-color: #888;
+
+  /* Card shadows — remove */
+  --card-box-shadow: none;
+  --card-hover-box-shadow: none;
+}
+
+/* Override dark mode attribute too (if darkmode toggle leaves residue) */
+[data-theme='dark'] {
+  --global-bg: #0a0a0a;
+  --font-color: #c0c0c0;
+  --card-bg: #0f0f0f;
+  --sidebar-bg: #0a0a0a;
+  --search-bg: #0f0f0f;
+  --hr-border: #1a1a1a;
+  --hr-before-color: #333;
+  --tab-border-color: #1a1a1a;
+  --blockquote-color: #999;
+  --blockquote-bg: #0f0f0f;
+  --btn-color: #999;
+  --btn-bg: #0f0f0f;
+  --btn-hover-color: #e0e0e0;
+  --text-bg-hover: rgba(255, 255, 255, 0.05);
+  --light-grey: #1a1a1a;
+  --dark-grey: #333;
+  --white: #e0e0e0;
+  --text-highlight-color: #e0e0e0;
+  --scrollbar-color: #222;
+  --zoom-bg: #0a0a0a;
+  --mark-bg: rgba(255, 255, 255, 0.15);
+  --card-box-shadow: none;
+  --card-hover-box-shadow: none;
+  --toc-link-color: #888;
+}
