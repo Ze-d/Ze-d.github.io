@@ -232,3 +232,233 @@ a:hover {
 .recent-post-info .article-title .sticky {
   display: none;
 }
+
+/* ==========================================
+   Code Blocks — Minimal Left Border
+   ========================================== */
+
+/* Remove box shadow and rounded corners */
+figure.highlight {
+  background: #0f0f0f;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  margin: 16px 0;
+}
+
+/* Add left border instead of box */
+figure.highlight table,
+figure.highlight > div,
+figure.highlight > pre {
+  border-left: 2px solid #333;
+  border-radius: 0;
+}
+
+/* Code block background */
+figure.highlight .code,
+figure.highlight pre {
+  background: #0f0f0f;
+  color: #999;
+}
+
+/* Gutter (line numbers) — muted */
+figure.highlight .gutter {
+  background: #0d0d0d;
+  color: #444;
+  border-right: 1px solid #1a1a1a;
+}
+
+figure.highlight .gutter pre {
+  color: #444;
+}
+
+/* Remove toolbar (copy/language buttons) */
+figure.highlight .highlight-tools,
+figure.highlight .copy-button,
+.highlight-tools {
+  display: none !important;
+}
+
+/* Inline code */
+code {
+  background: #111;
+  color: #aaa;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 12px;
+}
+
+/* Code in headings should inherit heading size */
+h1 code, h2 code, h3 code, h4 code {
+  font-size: inherit;
+}
+
+/* Pre blocks */
+pre {
+  background: #0f0f0f;
+  padding: 12px 16px;
+  border-radius: 0;
+  border-left: 2px solid #333;
+  overflow-x: auto;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* ==========================================
+   Article Page — Typography
+   ========================================== */
+
+/* Article title */
+#post-info h1,
+.post-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e0e0e0;
+  line-height: 1.4;
+}
+
+/* Post meta */
+#post-info .article-meta,
+.post-meta {
+  font-size: 10px;
+  color: #555;
+}
+
+#post-info .article-meta a,
+#post-info .article-meta time,
+.post-meta a,
+.post-meta time {
+  color: #555;
+}
+
+#post-info .article-meta i {
+  color: #444;
+}
+
+/* Headings */
+#article-container h1,
+#article-container h2,
+#article-container h3,
+#article-container h4,
+#article-container h5,
+#article-container h6 {
+  font-family: inherit;
+  color: #e0e0e0;
+  margin: 1.5em 0 0.6em;
+  font-weight: 600;
+  border: none;
+}
+
+#article-container h1 { font-size: 16px; }
+#article-container h2 {
+  font-size: 15px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #222;
+}
+#article-container h3 { font-size: 14px; }
+#article-container h4 { font-size: 13px; }
+
+/* Paragraphs */
+#article-container p {
+  margin: 0.8em 0;
+  color: #c0c0c0;
+}
+
+/* Blockquote — left border */
+blockquote,
+#article-container blockquote {
+  background: #0f0f0f;
+  border-left: 2px solid #333;
+  color: #999;
+  padding: 8px 16px;
+  margin: 16px 0;
+  border-radius: 0;
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  border-top: 1px solid #1a1a1a;
+  margin: 32px 0;
+}
+
+/* Lists */
+#article-container ul,
+#article-container ol {
+  padding-left: 1.5em;
+  color: #c0c0c0;
+}
+
+#article-container li {
+  margin: 0.3em 0;
+}
+
+/* Tables — minimal */
+#article-container table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 16px 0;
+}
+
+#article-container th {
+  background: #0f0f0f;
+  color: #999;
+  font-weight: 600;
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 2px solid #222;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#article-container td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #1a1a1a;
+  color: #c0c0c0;
+}
+
+/* Images — subtle frame */
+#article-container img {
+  border: 1px solid #1a1a1a;
+  border-radius: 2px;
+}
+
+/* Strong / bold */
+#article-container strong {
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+/* Post copyright block */
+.post-copyright {
+  background: #0f0f0f;
+  border: 1px solid #1a1a1a;
+  border-radius: 0;
+  color: #888;
+  font-size: 11px;
+}
+
+/* Related posts */
+.related-posts {
+  border-top: 1px solid #1a1a1a;
+  padding-top: 16px;
+}
+
+.related-posts a {
+  color: #999;
+}
+
+/* Tags and categories */
+.article-meta__tags,
+.article-meta__categories {
+  color: #555 !important;
+}
+
+.article-meta__tags:hover,
+.article-meta__categories:hover {
+  color: #999 !important;
+}
