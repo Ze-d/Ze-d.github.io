@@ -462,3 +462,191 @@ hr {
 .article-meta__categories:hover {
   color: #999 !important;
 }
+
+/* ==========================================
+   Navigation — Minimal Text
+   ========================================== */
+
+#nav {
+  background: #0a0a0a;
+  border-bottom: 1px solid #1a1a1a;
+  box-shadow: none;
+}
+
+#nav a,
+#nav .site-page {
+  color: #888;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+#nav a:hover,
+#nav .site-page:hover {
+  color: #e0e0e0;
+}
+
+/* Nav menu items */
+#nav #menus a {
+  text-decoration: none;
+}
+
+/* Nav icons — smaller and muted */
+#nav i {
+  color: #555;
+  font-size: 11px;
+}
+
+/* Mobile menu toggle */
+#nav #toggle-menu {
+  color: #888;
+}
+
+/* ==========================================
+   Footer — Minimal
+   ========================================== */
+
+#footer {
+  background: transparent;
+  border-top: 1px solid #1a1a1a;
+  padding: 20px 0;
+  color: #555;
+  font-size: 11px;
+}
+
+#footer a {
+  color: #666;
+  text-decoration: none;
+}
+
+#footer a:hover {
+  color: #999;
+}
+
+#footer .framework-info {
+  color: #444;
+}
+
+/* Remove footer background image overlay */
+#footer:before {
+  display: none;
+}
+
+/* ==========================================
+   Sidebar / Widget
+   ========================================== */
+
+#aside-content .card-widget {
+  background: #0f0f0f;
+  border: 1px solid #1a1a1a;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#aside-content .card-widget .item-headline {
+  font-size: 12px;
+  color: #999;
+  border-bottom: 1px solid #1a1a1a;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#aside-content .card-widget a {
+  color: #888;
+  text-decoration: none;
+}
+
+#aside-content .card-widget a:hover {
+  color: #ccc;
+}
+
+/* Sidebar archive/tag/category lists */
+#aside-content .card-archives a,
+#aside-content .card-tags a,
+#aside-content .card-categories a {
+  font-size: 11px;
+}
+
+/* Avatar card */
+#aside-content .card-info img {
+  border: 1px solid #222;
+  border-radius: 2px;
+}
+
+/* ==========================================
+   Cleanup — Hide Unwanted Elements
+   ========================================== */
+
+/* Hide the rightside floating buttons */
+#rightside {
+  display: none !important;
+}
+
+/* Hide social share buttons */
+#social-share,
+.social-share,
+.share-article {
+  display: none !important;
+}
+
+/* Hide the #web_bg background overlay */
+#web_bg {
+  display: none !important;
+}
+
+/* Hide loading screen */
+#loading-box,
+.loading-box,
+.pace {
+  display: none !important;
+}
+
+/* Remove top banner images on all pages */
+#page-header {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* Hide post edit button, reward button */
+.post-edit-link,
+#reward {
+  display: none !important;
+}
+
+/* Post nav (prev/next) */
+#post-nav {
+  border-top: 1px solid #1a1a1a;
+  padding-top: 16px;
+  margin-top: 32px;
+}
+
+#post-nav a {
+  color: #888;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+#post-nav a:hover {
+  color: #ccc;
+}
+
+/* ==========================================
+   Tags Page
+   ========================================== */
+
+.tag-cloud a,
+.card-tags .tag-cloud a {
+  color: #888;
+  background: #0f0f0f;
+  border: 1px solid #1a1a1a;
+  border-radius: 2px;
+  padding: 2px 8px;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.tag-cloud a:hover,
+.card-tags .tag-cloud a:hover {
+  color: #ccc;
+  border-color: #333;
+}
