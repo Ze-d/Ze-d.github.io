@@ -6,7 +6,7 @@
 - 源文件分支：`source`
 - 静态发布分支：`main`
 
-本 README 基于原《Hexo新建个人博客》文章整理，覆盖博客的日常写作、构建、发布与协作流程。
+本 README 基于 [《Hexo新建个人博客》](https://ze-d.github.io/2025/03/15/Hexo新建个人博客/) 整理，覆盖博客的日常写作、构建、发布与协作流程。
 
 ## 1. 仓库结构
 
@@ -196,8 +196,6 @@ feat(post): add A2A protocol notes
 fix(site): correct canonical URL
 docs: update blog maintenance guide
 ```
-
-详细说明见线上文章：<https://ze-d.github.io/2025/05/28/Git-Commit规范指南/>
 
 ## 9. 常见问题
 
