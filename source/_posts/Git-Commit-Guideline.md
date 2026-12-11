@@ -2,6 +2,7 @@
 title: Git Commit规范指南
 date: 2025-05-28 11:28:43
 tags: [code,dev]
+permalink: /2025/05/28/Git-Commit规范指南/
 ---
 
 ## **1. Commit Message 的基本结构**
