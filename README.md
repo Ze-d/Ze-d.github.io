@@ -107,6 +107,7 @@ npx hexo server
   - `deploy`：推送到 `main`
 - **主题**：`themes/butterfly/_config.yml`
   - 默认暗色，关闭暗色切换
+  - 配色：Kanagawa Wave（背景 `#1F1F28`，强调 `#FF9E3B`）
   - 导航：Posts / Tags / Archives / Links / About
   - 侧栏只保留文章页目录，关闭头像/公告/归档/标签/最近文章等卡片
   - 使用 `source/img/og.png` 作为社交分享图
