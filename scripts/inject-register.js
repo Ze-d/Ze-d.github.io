@@ -16,6 +16,9 @@ hexo.extend.filter.register('after_init', function () {
 
   const injector = hexo.extend.injector;
 
+  // Global skip link
+  injector.register('body_begin', '<a class="skip-link" href="#content-inner">跳到正文</a>');
+
   // Map 'head' items to head_end (before </head>)
   if (Array.isArray(injectCfg.head)) {
     injectCfg.head.forEach(function (item) {
@@ -33,4 +36,20 @@ hexo.extend.filter.register('after_init', function () {
       }
     });
   }
+});
+
+// Home page intro — only the first page of the index.
+hexo.extend.filter.register('after_render:html', function (str, data) {
+  if (!data || data.path !== 'index.html') return str;
+  if (str.indexOf('class="terminal-intro"') !== -1) return str;
+
+  const intro = [
+    '<section class="terminal-intro" aria-label="Introduction">',
+    '  <p class="cmd"><span class="prompt">$</span> whoami</p>',
+    '  <p class="out">Zed — reading, writing, coding</p>',
+    '  <p class="cmd"><span class="prompt">$</span> ls -la posts</p>',
+    '</section>'
+  ].join('\n');
+
+  return str.replace(/(<div class="recent-posts[^>]*>)/, '$1\n' + intro);
 });

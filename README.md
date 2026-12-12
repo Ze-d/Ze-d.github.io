@@ -31,10 +31,13 @@
 │   ├── _posts/                  # 文章
 │   ├── _data/link.yml           # 友链数据
 │   ├── css/brutalist.css        # 自定义终端风格样式
+│   ├── fonts/                   # 自托管 JetBrains Mono（OFL）
 │   ├── img/                     # 站点图片（输出到 /img/）
 │   ├── tags/index.md            # 标签页
 │   ├── categories/index.md      # 分类页
-│   └── links/index.md           # 友链页
+│   ├── links/index.md           # 友链页
+│   ├── about/index.md           # 关于页
+│   └── 404.html                 # 独立终端风格 404 页面
 ├── themes/butterfly/            # Butterfly 主题（vendored，不带嵌套 .git）
 └── docs/superpowers/            # 设计与实施记录
 ```
@@ -104,10 +107,13 @@ npx hexo server
   - `deploy`：推送到 `main`
 - **主题**：`themes/butterfly/_config.yml`
   - 默认暗色，关闭暗色切换
-  - 导航：Posts / Tags / Links
+  - 导航：Posts / Tags / Archives / Links / About
+  - 侧栏只保留文章页目录，关闭头像/公告/归档/标签/最近文章等卡片
+  - 使用 `source/img/og.png` 作为社交分享图
 - **自定义样式**：`source/css/brutalist.css`
   - 通过 `_config.yml` 的 `inject.head` 注入
   - 由 `scripts/inject-register.js` 注册到 Hexo 的 `head_end`
+  - 首页 `$ whoami` 简介与 skip link 也由该脚本注入
 - **图片资源**：`source/img/`，构建后对应 `/img/...`
 - **友链**：`source/_data/link.yml`
 

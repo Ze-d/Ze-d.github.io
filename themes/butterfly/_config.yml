@@ -17,9 +17,11 @@ nav:
   fixed: false
 
 menu:
-  Posts: / || fas fa-file
-  Tags: /tags/ || fas fa-tags
-  Links: /links/ || fas fa-link
+  Posts: /
+  Tags: /tags/
+  Archives: /archives/
+  Links: /links/
+  About: /about/
 
 # --------------------------------------
 # Code Blocks Settings
@@ -34,8 +36,8 @@ code_blocks:
   word_wrap: false
 
   # Toolbar
-  copy: false
-  language: false
+  copy: true
+  language: true
   # true: shrink the code blocks | false: expand the code blocks | none: expand code blocks and hide the button
   shrink: false
   fullpage: false
@@ -52,14 +54,14 @@ social:
 favicon: /img/favicon.ico
 
 avatar:
-  img: /img/asuka.jpg
+  img: /img/og.png
   effect: false
 
 # Disable all banner images
-disable_top_img: false
+disable_top_img: true
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: /img/bkground.png
+default_top_img:
 
 # The banner image of index page
 index_img:
@@ -88,7 +90,7 @@ footer_img: false
 
 # Website Background
 # Can set it to color or image url
-background: /img/bkground.png
+background:
 
 cover:
   # Disable the cover or not
@@ -191,7 +193,7 @@ toc:
   number: true
   expand: false
   # Only for post
-  style_simple: false
+  style_simple: true
   scroll_percent: true
 
 post_copyright:
@@ -266,7 +268,7 @@ aside:
   enable: true
   hide: false
   # Show the button to hide the aside in bottom right button
-  button: true
+  button: false
   mobile: true
   # Position: left / right
   position: right
@@ -275,7 +277,7 @@ aside:
     tag: true
     category: true
   card_author:
-    enable: true
+    enable: false
     description:
     button:
       enable: true
@@ -283,10 +285,10 @@ aside:
       text: Follow Me
       link: https://github.com/ze-d
   card_announcement:
-    enable: true
+    enable: false
     content: welcome to my Blog
   card_recent_post:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 5
     # Sort: date / updated
@@ -300,14 +302,14 @@ aside:
     storage: 10
     avatar: true
   card_categories:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 8
     # Choose: none / true / false
     expand: none
     sort_order:
   card_tags:
-    enable: true
+    enable: false
     # If set 0 will show all
     limit: 40
     color: false
@@ -317,7 +319,7 @@ aside:
     order: 1
     sort_order:
   card_archives:
-    enable: true
+    enable: false
     # Type: monthly / yearly
     type: monthly
     # Eg: YYYY年MM月
@@ -328,7 +330,7 @@ aside:
     limit: 8
     sort_order:
   card_post_series:
-    enable: true
+    enable: false
     # The title shows the series name
     series_title: false
     # Order by title or date
@@ -336,7 +338,7 @@ aside:
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: -1
   card_webinfo:
-    enable: true
+    enable: false
     post_count: true
     last_push_date: true
     sort_order:
@@ -509,7 +511,7 @@ search:
 share:
   # Choose: sharejs / addtoany
   # Leave it empty if you don't need share
-  use: sharejs
+  use:
 
   # Share.js
   # https://github.com/overtrue/share.js
@@ -822,7 +824,7 @@ blog_title_font:
 
 # The setting of divider icon
 hr_icon:
-  enable: true
+  enable: false
   # The unicode value of Font Awesome icon, such as '\3423'
   icon:
   icon_top:
